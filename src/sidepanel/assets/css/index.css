@@ -1,0 +1,9 @@
+/**
+ *
+ * src/sidepanel/assets/css/index.css
+ *
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

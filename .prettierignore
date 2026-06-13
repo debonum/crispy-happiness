@@ -1,0 +1,8 @@
+#
+# .prettierignore
+#
+
+/build
+/node_modules
+yarn.lock
+/package
